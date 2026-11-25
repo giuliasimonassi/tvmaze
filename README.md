@@ -2,6 +2,9 @@
 
 A web app for browsing TV shows and their episodes, using the [TVmaze API](https://www.tvmaze.com/api).
 
+**Live demo:** <https://giuliasimonassi.github.io/tvmaze/>. It is published automatically by
+`.github/workflows/pages.yml` on every push to `main`.
+
 <!-- Screenshot: run `npm run dev`, search for a show, open it, and save a screenshot as docs/screenshot.png -->
 ![Episode Guide showing a show's details and episodes](docs/screenshot.png)
 

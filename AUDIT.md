@@ -65,3 +65,10 @@ again. This file is sanitized: it contains no secret values or personal data.
 
 - Repository settings on GitHub (visibility) are outside the files checked.
 - Finding no issues does not prove the project is safe.
+
+## Follow-up check: GitHub Pages workflow (25 November 2026)
+
+A workflow was added to publish the project on GitHub Pages (`.github/workflows/pages.yml`).
+I re-checked it for publication risks: it uses no repository secrets, its permissions are
+limited to `contents: read`, `pages: write` and `id-token: write`, and only build output is
+published. The published files are the `dist/` build. `npm test` runs before every deploy. No new issues were found.
