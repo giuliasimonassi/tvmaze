@@ -53,8 +53,9 @@ again. This file is sanitized: it contains no secret values or personal data.
 - Secret scan of the working tree and of all history: 0 matches. No personal email in files or
   in commit metadata.
 - The README contains all seven required sections.
-- **Remaining issue:** the README references `docs/screenshot.png`, which still has to be added.
-  The audit environment could not reach the TVmaze API, so the screenshot must be taken locally.
+- **Remaining issue (resolved 12 December 2026):** the README referenced `docs/screenshot.png`
+  before it existed. The screenshot was later taken from the live GitHub Pages site and added,
+  cropped to the app only, so no browser tabs or other personal content are visible.
 
 ## Remaining limitations
 
